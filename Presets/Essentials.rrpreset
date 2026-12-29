@@ -1,0 +1,142 @@
+{
+  "creator": "Robin Morand",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://github.com/robin-morand/RapidRAW-Latitude",
+  "presets": [
+    {
+      "folder": {
+        "name": "LATITUDE — Essentials",
+        "id": "d1d3cddc-7d89-5142-9812-3b7d1ff78719",
+        "children": [
+          {
+            "name": "Basic Edit",
+            "id": "f8555123-8408-5b73-b25b-3b49772b79f5",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "contrast": 16,
+              "highlights": -25,
+              "shadows": 16,
+              "blacks": -8,
+              "whites": 3,
+              "toneMapper": "agx"
+            }
+          },
+          {
+            "name": "Clean Edit",
+            "id": "2772723d-2256-57c6-8008-f55acb3c8544",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "contrast": 7,
+              "highlights": -36,
+              "shadows": 30,
+              "blacks": -3,
+              "whites": 5,
+              "sharpness": 18,
+              "vibrance": 11,
+              "toneMapper": "agx"
+            }
+          },
+          {
+            "name": "More Punch",
+            "id": "366847ee-a029-55d8-8572-e91f9d005e21",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "contrast": 35,
+              "highlights": -11,
+              "shadows": 3,
+              "blacks": -14,
+              "whites": 8,
+              "clarity": 16,
+              "toneMapper": "agx"
+            }
+          },
+          {
+            "name": "Soft Edit",
+            "id": "e1d816be-83f1-5665-92cc-d523995a493f",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "contrast": -23,
+              "highlights": -29,
+              "shadows": 21,
+              "blacks": 1,
+              "clarity": -10,
+              "toneMapper": "agx"
+            }
+          },
+          {
+            "name": "Dynamic Range",
+            "id": "a7c848e3-c2ec-5f0c-bb36-1f43da5438d2",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "highlights": -68,
+              "shadows": 55,
+              "whites": -12,
+              "toneMapper": "agx"
+            }
+          },
+          {
+            "name": "Color Boost",
+            "id": "5309d7b3-ae80-50a2-ba31-8e8449d48cd4",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "vibrance": 40,
+              "saturation": 10,
+              "toneMapper": "agx"
+            }
+          },
+          {
+            "name": "Detail Boost",
+            "id": "5da2f810-1fef-59cf-b2f2-33e8b597bfbf",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "clarity": 20,
+              "structure": 29,
+              "sharpness": 22,
+              "toneMapper": "agx"
+            }
+          },
+          {
+            "name": "Clean B&W",
+            "id": "7aa000e4-e076-5777-b890-b1abaa17bae5",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "contrast": 16,
+              "highlights": -24,
+              "shadows": 17,
+              "blacks": -7,
+              "monochromeEnabled": true,
+              "monochromeMix": {
+                "aquas": 0,
+                "blues": -18,
+                "greens": 0,
+                "magentas": 0,
+                "oranges": 12,
+                "purples": 0,
+                "reds": 0,
+                "yellows": 0
+              },
+              "toneMapper": "agx"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

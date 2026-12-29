@@ -1,0 +1,903 @@
+{
+  "creator": "Robin Morand",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://github.com/robin-morand/RapidRAW-Latitude",
+  "presets": [
+    {
+      "folder": {
+        "name": "LATITUDE — Landscape B&W",
+        "id": "6eff7552-c4e4-5f49-b93f-82d07b7327ba",
+        "children": [
+          {
+            "name": "Classic",
+            "id": "8edda0b0-f4a3-57c3-96a3-2645abb7a54f",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "contrast": 19,
+              "highlights": -23,
+              "shadows": 15,
+              "blacks": -8,
+              "monochromeEnabled": true,
+              "monochromeMix": {
+                "aquas": 0,
+                "blues": -20,
+                "greens": 9,
+                "magentas": 0,
+                "oranges": 0,
+                "purples": 0,
+                "reds": 0,
+                "yellows": 11
+              },
+              "toneMapper": "agx"
+            }
+          },
+          {
+            "name": "Soft",
+            "id": "eae4e603-7f37-504d-ba2f-d081c532c343",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "contrast": -26,
+              "highlights": -34,
+              "shadows": 24,
+              "blacks": 3,
+              "whites": -6,
+              "clarity": -11,
+              "monochromeEnabled": true,
+              "monochromeMix": {
+                "aquas": 0,
+                "blues": -7,
+                "greens": 15,
+                "magentas": 0,
+                "oranges": 0,
+                "purples": 0,
+                "reds": 0,
+                "yellows": 0
+              },
+              "curveMode": "point",
+              "curves": {
+                "blue": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "green": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "luma": [
+                  {
+                    "x": 0,
+                    "y": 2
+                  },
+                  {
+                    "x": 36,
+                    "y": 44
+                  },
+                  {
+                    "x": 85,
+                    "y": 95
+                  },
+                  {
+                    "x": 145,
+                    "y": 149
+                  },
+                  {
+                    "x": 208,
+                    "y": 205
+                  },
+                  {
+                    "x": 255,
+                    "y": 248
+                  }
+                ],
+                "red": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ]
+              },
+              "pointCurves": {
+                "blue": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "green": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "luma": [
+                  {
+                    "x": 0,
+                    "y": 2
+                  },
+                  {
+                    "x": 36,
+                    "y": 44
+                  },
+                  {
+                    "x": 85,
+                    "y": 95
+                  },
+                  {
+                    "x": 145,
+                    "y": 149
+                  },
+                  {
+                    "x": 208,
+                    "y": 205
+                  },
+                  {
+                    "x": 255,
+                    "y": 248
+                  }
+                ],
+                "red": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ]
+              },
+              "toneMapper": "agx"
+            }
+          },
+          {
+            "name": "Deep",
+            "id": "f2c6add7-7eac-5a87-a562-a569cb12b044",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "contrast": 39,
+              "highlights": -16,
+              "shadows": -7,
+              "blacks": -18,
+              "whites": 4,
+              "monochromeEnabled": true,
+              "monochromeMix": {
+                "aquas": -21,
+                "blues": -52,
+                "greens": 0,
+                "magentas": 0,
+                "oranges": 0,
+                "purples": 0,
+                "reds": 0,
+                "yellows": 12
+              },
+              "curveMode": "point",
+              "curves": {
+                "blue": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "green": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "luma": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 36,
+                    "y": 26
+                  },
+                  {
+                    "x": 85,
+                    "y": 69
+                  },
+                  {
+                    "x": 145,
+                    "y": 140
+                  },
+                  {
+                    "x": 208,
+                    "y": 213
+                  },
+                  {
+                    "x": 255,
+                    "y": 254
+                  }
+                ],
+                "red": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ]
+              },
+              "pointCurves": {
+                "blue": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "green": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "luma": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 36,
+                    "y": 26
+                  },
+                  {
+                    "x": 85,
+                    "y": 69
+                  },
+                  {
+                    "x": 145,
+                    "y": 140
+                  },
+                  {
+                    "x": 208,
+                    "y": 213
+                  },
+                  {
+                    "x": 255,
+                    "y": 254
+                  }
+                ],
+                "red": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ]
+              },
+              "toneMapper": "agx"
+            }
+          },
+          {
+            "name": "Texture",
+            "id": "f3275a11-deb3-5f14-b297-b19b03505352",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "contrast": 13,
+              "highlights": -29,
+              "shadows": 28,
+              "blacks": -6,
+              "structure": 38,
+              "clarity": 30,
+              "monochromeEnabled": true,
+              "monochromeMix": {
+                "aquas": 0,
+                "blues": -17,
+                "greens": 23,
+                "magentas": 0,
+                "oranges": 0,
+                "purples": 0,
+                "reds": 0,
+                "yellows": -12
+              },
+              "curveMode": "point",
+              "curves": {
+                "blue": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "green": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "luma": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 36,
+                    "y": 38
+                  },
+                  {
+                    "x": 85,
+                    "y": 91
+                  },
+                  {
+                    "x": 145,
+                    "y": 153
+                  },
+                  {
+                    "x": 208,
+                    "y": 211
+                  },
+                  {
+                    "x": 255,
+                    "y": 252
+                  }
+                ],
+                "red": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ]
+              },
+              "pointCurves": {
+                "blue": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "green": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "luma": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 36,
+                    "y": 38
+                  },
+                  {
+                    "x": 85,
+                    "y": 91
+                  },
+                  {
+                    "x": 145,
+                    "y": 153
+                  },
+                  {
+                    "x": 208,
+                    "y": 211
+                  },
+                  {
+                    "x": 255,
+                    "y": 252
+                  }
+                ],
+                "red": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ]
+              },
+              "toneMapper": "agx"
+            }
+          },
+          {
+            "name": "Luminous",
+            "id": "a5f85854-443e-5a6c-9c79-2f2ec64aa7e6",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "contrast": -4,
+              "highlights": -43,
+              "shadows": 39,
+              "blacks": 7,
+              "whites": -7,
+              "brightness": 0.39,
+              "monochromeEnabled": true,
+              "monochromeMix": {
+                "aquas": 0,
+                "blues": 7,
+                "greens": 22,
+                "magentas": 0,
+                "oranges": 0,
+                "purples": 0,
+                "reds": 0,
+                "yellows": 26
+              },
+              "curveMode": "point",
+              "curves": {
+                "blue": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "green": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "luma": [
+                  {
+                    "x": 0,
+                    "y": 1
+                  },
+                  {
+                    "x": 36,
+                    "y": 41
+                  },
+                  {
+                    "x": 85,
+                    "y": 95
+                  },
+                  {
+                    "x": 145,
+                    "y": 155
+                  },
+                  {
+                    "x": 208,
+                    "y": 210
+                  },
+                  {
+                    "x": 255,
+                    "y": 249
+                  }
+                ],
+                "red": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ]
+              },
+              "pointCurves": {
+                "blue": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "green": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "luma": [
+                  {
+                    "x": 0,
+                    "y": 1
+                  },
+                  {
+                    "x": 36,
+                    "y": 41
+                  },
+                  {
+                    "x": 85,
+                    "y": 95
+                  },
+                  {
+                    "x": 145,
+                    "y": 155
+                  },
+                  {
+                    "x": 208,
+                    "y": 210
+                  },
+                  {
+                    "x": 255,
+                    "y": 249
+                  }
+                ],
+                "red": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ]
+              },
+              "toneMapper": "agx"
+            }
+          },
+          {
+            "name": "Silver",
+            "id": "2f53e6d2-5fc6-5507-a267-05d1503a3ff2",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "contrast": 25,
+              "highlights": -35,
+              "shadows": 27,
+              "blacks": -12,
+              "whites": 7,
+              "clarity": 9,
+              "monochromeEnabled": true,
+              "monochromeMix": {
+                "aquas": 0,
+                "blues": -45,
+                "greens": -21,
+                "magentas": 0,
+                "oranges": 0,
+                "purples": 0,
+                "reds": 15,
+                "yellows": 23
+              },
+              "curveMode": "point",
+              "curves": {
+                "blue": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "green": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "luma": [
+                  {
+                    "x": 0,
+                    "y": 3
+                  },
+                  {
+                    "x": 36,
+                    "y": 30
+                  },
+                  {
+                    "x": 85,
+                    "y": 77
+                  },
+                  {
+                    "x": 145,
+                    "y": 151
+                  },
+                  {
+                    "x": 208,
+                    "y": 214
+                  },
+                  {
+                    "x": 255,
+                    "y": 251
+                  }
+                ],
+                "red": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ]
+              },
+              "pointCurves": {
+                "blue": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "green": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "luma": [
+                  {
+                    "x": 0,
+                    "y": 3
+                  },
+                  {
+                    "x": 36,
+                    "y": 30
+                  },
+                  {
+                    "x": 85,
+                    "y": 77
+                  },
+                  {
+                    "x": 145,
+                    "y": 151
+                  },
+                  {
+                    "x": 208,
+                    "y": 214
+                  },
+                  {
+                    "x": 255,
+                    "y": 251
+                  }
+                ],
+                "red": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ]
+              },
+              "toneMapper": "agx"
+            }
+          },
+          {
+            "name": "Muted",
+            "id": "7c442068-04ef-540d-9a6e-c783a78bec84",
+            "presetType": "tool",
+            "includeMasks": false,
+            "includeCropTransform": false,
+            "adjustments": {
+              "contrast": 10,
+              "highlights": -32,
+              "shadows": 14,
+              "blacks": 34,
+              "whites": -33,
+              "monochromeEnabled": true,
+              "monochromeMix": {
+                "aquas": 0,
+                "blues": -14,
+                "greens": 7,
+                "magentas": 0,
+                "oranges": 0,
+                "purples": 0,
+                "reds": 0,
+                "yellows": 0
+              },
+              "curveMode": "point",
+              "curves": {
+                "blue": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "green": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "luma": [
+                  {
+                    "x": 0,
+                    "y": 9
+                  },
+                  {
+                    "x": 36,
+                    "y": 43
+                  },
+                  {
+                    "x": 85,
+                    "y": 89
+                  },
+                  {
+                    "x": 145,
+                    "y": 144
+                  },
+                  {
+                    "x": 208,
+                    "y": 201
+                  },
+                  {
+                    "x": 255,
+                    "y": 244
+                  }
+                ],
+                "red": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ]
+              },
+              "pointCurves": {
+                "blue": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "green": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ],
+                "luma": [
+                  {
+                    "x": 0,
+                    "y": 9
+                  },
+                  {
+                    "x": 36,
+                    "y": 43
+                  },
+                  {
+                    "x": 85,
+                    "y": 89
+                  },
+                  {
+                    "x": 145,
+                    "y": 144
+                  },
+                  {
+                    "x": 208,
+                    "y": 201
+                  },
+                  {
+                    "x": 255,
+                    "y": 244
+                  }
+                ],
+                "red": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 255,
+                    "y": 255
+                  }
+                ]
+              },
+              "toneMapper": "agx"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

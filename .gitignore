@@ -1,0 +1,5 @@
+/sortie/
+/raw/
+.venv/
+__pycache__/
+*.rrdata

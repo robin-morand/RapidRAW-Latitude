@@ -1,0 +1,123 @@
+<!doctype html><html lang="{{lang}}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LATITUDE · Robin Morand</title>
+<style>
+*{box-sizing:border-box}body{background:#171819;color:#eee;font:15px system-ui;margin:auto;padding:14px 2%;max-width:1900px}
+a,small{color:#dfcfb5}button,select{color:inherit;background:#282b2c;border:1px solid #494b4c;border-radius:7px;padding:7px;max-width:100%;cursor:pointer;font:inherit}
+button:hover,select:hover{border-color:#d4b485}header,nav,footer,.line{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}header strong{margin-right:auto;font-size:18px}nav label{display:grid;gap:4px;font-size:13px;color:#d6d0c9;max-width:100%}nav{align-items:end}select{font-size:15px;color:white}
+#stage{position:relative;height:65vh;overflow:hidden;background:#101112}
+#stage img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;pointer-events:none}
+#bar{position:absolute;inset-block:0;width:44px;transform:translateX(-50%);cursor:ew-resize;touch-action:none;user-select:none;display:grid;place-items:center}
+#bar:before{content:"";position:absolute;inset-block:0;width:2px;background:white;box-shadow:0 0 4px #0009}
+#bar:after{content:"‹ ›";position:relative;color:white;background:#161819cc;border:2px solid white;border-radius:50%;width:32px;text-align:center;line-height:32px;font-weight:bold}
+#bar:hover:after,#bar:active:after{background:#725735}
+input{width:100%;accent-color:#e1c997;cursor:ew-resize}footer{justify-content:space-between}
+#keys{display:block;margin-bottom:8px}#stage.loading img{opacity:.25}
+#credit{font-size:13px;color:#bbb}#photo{max-width:min(350px,90vw)}
+</style>
+<header><strong id="title"></strong><span>{{languages}}</span></header>
+<nav>
+<label>{{family}}<select id="family"></select></label>
+<label>Preset<select id="look"></select></label>
+<button id="prev" aria-label="{{previous}}">‹</button><button id="next" aria-label="{{next}}">›</button>
+<label>Photo<select id="photo"></select></label>
+<button id="back" aria-label="{{back}}">−</button><button id="forward" aria-label="{{forward}}">+</button>
+<label>{{left}}<select id="mode"></select></label>
+</nav>
+<small id="keys">{{keys}}</small>
+<div id="stage"><img id="after" alt="Preset"><img id="before" alt="{{compare}}"><div id="bar" aria-hidden="true"></div></div>
+<input type="range" id="split" aria-label="{{split}}" value="50" step="0.01">
+<footer><a id="left" target="_blank"></a><small id="status"></small><a id="right" target="_blank"></a></footer>
+<div id="credit"></div>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id),photo=$('photo'),family=$('family'),look=$('look'),split=$('split'),mode=$('mode');
+$('title').textContent=data.title+' · AgX';
+
+function options(el,items){
+ const old=el.value;el.replaceChildren();
+ items.forEach((name,i)=>el.add(new Option((i+1)+' · '+name,name,false,name===old)));
+}
+const photos=Object.keys(data.photos),groups=Object.keys(data.groups);
+function url(c){return 'cache/'+c+'/'+data.photos[photo.value].id+'.jpeg'}
+function show(){
+ const right=data.groups[family.value][look.value];
+ if(!right)return;
+ const left=mode.value||data.ref;
+ $('stage').classList.add('loading');
+ $('status').textContent='{{loading}}';
+ $('left').textContent=mode.selectedOptions[0].text+' ↗';
+ $('right').textContent=family.value+' · '+look.value+' ↗';
+ $('before').src=$('left').href=url(left);
+ $('after').src=$('right').href=url(right);
+
+ $('credit').textContent=data.photos[photo.value].credit;
+ const state=new URLSearchParams({preset:right,photo:photo.selectedIndex,left:mode.value,split:split.value});
+ history.replaceState(null,'','#'+state);
+ $('language').hash=state.toString();
+}
+for(const id of ['before','after']){
+ $(id).onload=()=>{
+  if(['before','after'].every(k=>$(k).complete && $(k).naturalWidth)){
+    $('stage').classList.remove('loading');$('status').textContent='{{loaded}}';
+  }
+ };
+ $(id).onerror=()=>{$('status').textContent='{{error}}'};
+}
+function populate(){options(look,Object.keys(data.groups[family.value]));show()}
+function move(d,el=look){el.selectedIndex=(el.selectedIndex+d+el.length)%el.length;show()}
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+$('back').onclick=()=>move(-1,photo);$('forward').onclick=()=>move(1,photo);
+look.onchange=photo.onchange=mode.onchange=show;family.onchange=populate;
+const params=new URLSearchParams(location.hash.slice(1));
+options(family,groups);options(photo,photos);
+mode.add(new Option('{{reference}}',''));
+for(const [g,items] of Object.entries(data.groups)){
+ const block=document.createElement('optgroup');block.label=g;mode.append(block);
+ for(const [name,id] of Object.entries(items)){
+   block.append(new Option(g+' · '+name,id));
+   if(id===params.get('preset'))family.value=g;
+   if(id===params.get('left'))mode.value=id;
+ }
+}
+options(look,Object.keys(data.groups[family.value]));
+for(const [n,id] of Object.entries(data.groups[family.value]))if(id===params.get('preset'))look.value=n;
+const p=Number(params.get('photo'));if(Number.isInteger(p)&&p>=0&&p<photo.length)photo.selectedIndex=p;
+window.addEventListener('keydown',e=>{
+ if(['ArrowLeft','ArrowRight'].includes(e.key)&&!e.ctrlKey&&!e.altKey&&e.target!==split){
+  e.preventDefault();move(e.key==='ArrowLeft'?-1:1,photo);
+ }
+});
+const bar=$('bar'),stage=$('stage');
+let offset=0;
+bar.onpointerdown=e=>{
+ if(!e.isPrimary||e.button!==0)return;
+ const rect=stage.getBoundingClientRect();
+ offset=e.clientX-rect.left-rect.width*split.valueAsNumber/100;
+ bar.setPointerCapture(e.pointerId);
+};
+bar.onpointermove=e=>{
+ if(!bar.hasPointerCapture(e.pointerId))return;
+ const rect=stage.getBoundingClientRect();
+ split.valueAsNumber=Math.max(0,Math.min(100,100*(e.clientX-rect.left-offset)/rect.width));
+ split.oninput();
+};
+const held=new Set();
+window.addEventListener('blur',()=>held.clear());
+window.addEventListener('keyup',e=>held.delete(e.code));
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.isComposing||e.ctrlKey&&e.altKey||e.target.isContentEditable||e.target.matches('textarea,input:not([type=range])'))return;
+ if(!e.altKey&&!e.ctrlKey&&['KeyF','KeyP'].includes(e.code))held.add(e.code);
+ const digit=/^(?:Digit|Numpad)([0-9])$/.exec(e.code)?.[1]??e.key;
+ if(!/^[0-9]$/.test(digit))return;
+ const target=e.ctrlKey?family:e.altKey?look:held.has('KeyF')?family:held.has('KeyP')?look:photo;
+ const i=digit==='0'?9:Number(digit)-1;
+ if(i===9&&target!==look)return;
+ e.preventDefault();
+ if(e.repeat||i>=target.length||target.selectedIndex===i)return;
+ target.selectedIndex=i;
+ target.dispatchEvent(new Event('change'));
+},true);
+split.oninput=()=>{$('before').style.clipPath='inset(0 '+(100-split.value)+'% 0 0)';$('bar').style.left=split.value+'%'};
+if(params.has('split'))split.value=params.get('split');
+$('language').onclick=()=>{const state=new URLSearchParams(location.hash.slice(1));state.set('split',split.value);$('language').hash=state.toString()};
+split.oninput();show();</script></html>
